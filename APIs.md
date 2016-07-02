@@ -1,6 +1,6 @@
 We are using several APIs. 
 
-#Elsevier
+#Elsevier/Scopus
 Citations.
 
 #PubMed
