@@ -8,6 +8,9 @@ Pretty much everything is based on the data object we build early on. It is this
                 "PMID":
                 "zotero":
              }
+             "Extras" : {
+                "":
+             }
              all the other fields... 
         },
         {next paper},
