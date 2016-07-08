@@ -9,7 +9,12 @@ Pretty much everything is based on the data object we build early on. It is this
                 "zotero":
              }
              "Extras" : {
-                "":
+                "CleanInstitute":
+                "Citations":
+                "LatLong": {
+                    "Lat":
+                    "Long":
+                 }
              }
              all the other fields... 
         },
