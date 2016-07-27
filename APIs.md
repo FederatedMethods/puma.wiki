@@ -1,13 +1,21 @@
 We are using several APIs. 
 
+#Altmetric
+Other stats to display on the web pages.
+
+#DOI.org
+Lots of extra metadata about the papers.
+
 #Elsevier/Scopus
-Citations.
+Citations:
+http://api.elsevier.com/content/search/scopus
 
 #PubMed
-Lots of extra metadata.
+Lots of extra metadata about the papers.
 
 #WikiData
-Can we use this to geocode the institutes?
+Geocode first author institutes:
+https://query.wikidata.org/
 
 #Zotero
 The source of the list of papers.
