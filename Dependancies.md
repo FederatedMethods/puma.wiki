@@ -14,7 +14,7 @@ maybe useful info on field descriptions
 http://www.nlm.nih.gov/bsd/mms/medlineelements.html
 
 ###requests###
-
+sudo apt-get install python-requests
 
 ###Google docs###
 Can interact with google docs - not currently using this.
