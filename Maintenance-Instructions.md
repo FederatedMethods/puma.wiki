@@ -13,7 +13,11 @@ The wikidata lookup uses a SPARQL query to get the coordinates of an institution
 New wikidata item can be added through a link on the left sidebar. Coordinates can be added by scrolling to the bottom of the statements section on the item page. If the institution has a headquarters location it might be better to add the coordinates to the headquarters statement. In the big data object the coordinated can be accessed using the indexes `['Extras']['LatLong']`.
 ## Google Address Lookup
 The coordinates need to be converted to cities and countries to be plotted on the different maps. The google maps API takes in the coordinates and returns a breakdown of the address. The following indexes are set in the big data object `['Extras']['country_code']` and `['Extras']['postal_town']`.
+
 # Author Network
+The best looking network graphs for this problem are force directed graphs. You put in the node data and connections data and it should arrange itself. Initially it was done in real time on the webpage using the D3 library. But with 2000+ author and 40000+ connections this is far to slow. The only solution to solve the time constraints is to pre-calculate the graph. A very good program to do this with is "Gephi".
+
+The script outputs 2 csv files that are in the correct format for Gephi to use. They can be found at `/html/authornetwork/nodes.csv` and `/html/authornetwork/nodes.csv`
 
 # Stop Words
 The stop words file path is `/config/stopwords`. To add a word just type the word onto a new line. Comments can be created using the `|` symbol.
