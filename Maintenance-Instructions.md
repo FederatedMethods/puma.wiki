@@ -20,7 +20,7 @@ The best looking network graphs for this problem are force directed graphs. You 
 The script outputs 2 csv files that are in the correct format for Gephi to use. They can be found at `/html/authornetwork/nodes.csv` and `/html/authornetwork/connections.csv`
 
 ## Gephi graph creation process
-Once Gephi is intalled and you have created a blank graph import the csv files by going to File > Import spreadsheet. You will need to import both and ensure you select the correct option from the nodes and connections drop down menu. Make sure you untick the "Create missing nodes" option when you import the connections file.
+Once Gephi is installed and you have created a blank graph, import the csv files by going to File > Import spreadsheet. You will need to import both and ensure you select the correct option from the nodes and connections drop down menu. Make sure you untick the "Create missing nodes" option on the second page when you import the connections file.
 
 To transform it into a force directed graph go to the overview tab and in the bottom left pane select "Force Atlas" as the layout type and press `run`. You will need to then leave it to run until it has a reasonable layout. When it looks ok press `stop`.
 
