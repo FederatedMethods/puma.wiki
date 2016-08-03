@@ -11,6 +11,7 @@ Names of institutes change all the time (especially over the lifetime of long st
 
 #Add
 ##Geocode
+Automatically convert the institute name into coordinates and get the country and city name.
 
 ##Citations
 
