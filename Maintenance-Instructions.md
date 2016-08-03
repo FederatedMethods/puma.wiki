@@ -19,10 +19,15 @@ The best looking network graphs for this problem are force directed graphs. You 
 
 The script outputs 2 csv files that are in the correct format for Gephi to use. They can be found at `/html/authornetwork/nodes.csv` and `/html/authornetwork/connections.csv`
 
-IMPORT SPREADSHEET
-CUSTOMISE OPTIONS
-EXPORT AS PNG
-PUT IN CORRECT DIRECTORY SO IT APPEARS ON WEBPAGE
+Once Gephi is intalled and you have created a blank graph import the csv files by going to File > Import spreadsheet. You will need to import both and ensure you select the correct option from the nodes and connections drop down menu. Make sure you untick the "Create missing nodes" option when you import the connections file.
+
+To transform it into a force directed graph go to the overview tab and in the bottom left pane select "Force Atlas" as the layout type and press `run`. You will need to then leave it to run until it has a reasonable layout. When it looks ok press `stop`.
+
+There are lots of customisation options.
+
+To export it as a image got to `File > Export > SVG/PDF/PNG file`. Select PNG and then in options you need to make is sufficently large that the text can actually be read. I went for something about 15000x15000 pixels. The should be changed depending on how wide the graph is compared to its height.
+
+This then needs to be placed as `/html/authornetwork/author_network2.png` to appear on the webpage.
 
 # Stop Words
 The stop words file path is `/config/stopwords`. To add a word just type the word onto a new line. Comments can be created using the `|` symbol.
