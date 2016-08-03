@@ -7,6 +7,7 @@ The file tree looks a little like:
     --- doi
     --- pubmed
     --- zotero
+    -- geodata
     - config
     - data*        <- Outputed csv files etc
     - html*        <- Outputed html files
