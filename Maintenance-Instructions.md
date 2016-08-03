@@ -19,5 +19,10 @@ The best looking network graphs for this problem are force directed graphs. You 
 
 The script outputs 2 csv files that are in the correct format for Gephi to use. They can be found at `/html/authornetwork/nodes.csv` and `/html/authornetwork/connections.csv`
 
+IMPORT SPREADSHEET
+CUSTOMISE OPTIONS
+EXPORT AS PNG
+PUT IN CORRECT DIRECTORY SO IT APPEARS ON WEBPAGE
+
 # Stop Words
 The stop words file path is `/config/stopwords`. To add a word just type the word onto a new line. Comments can be created using the `|` symbol.
