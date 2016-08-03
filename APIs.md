@@ -19,3 +19,9 @@ https://query.wikidata.org/
 
 #Zotero
 The source of the list of papers.
+
+#Google Maps
+Used in combination withe Wikidata to geocode first author institutes.
+
+#Google Charts
+Used for drawing charts on the html pages.
