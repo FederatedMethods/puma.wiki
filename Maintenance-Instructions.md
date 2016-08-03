@@ -1,4 +1,4 @@
-# Institution Location
+# Institution Location (Geocode)
 There are 3 steps to getting an institution location.
 
 1. Institution Cleaning - Get a clean institution name using first author email address or affiliation.
