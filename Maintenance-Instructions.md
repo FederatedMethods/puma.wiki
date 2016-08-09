@@ -34,4 +34,4 @@ To export it as a image got to `File > Export > SVG/PDF/PNG file`. Select PNG an
 This then needs to be placed as `/html/authornetwork/author_network2.png` to appear on the webpage.
 
 # Stop Words
-Stop words are used for the abstract word analysis to filter out normal words such as "and" and "the". The stop words file path is `/config/stopwords`. To add a word just type the word onto a new line. Comments can be created using the `|` symbol.
+Stop words are used for the abstract word analysis to filter out irrelevant words such as "and" and "the". The stop words file path is `/config/stopwords`. To add a word just type the word onto a new line. Comments can be created using the `|` symbol.
