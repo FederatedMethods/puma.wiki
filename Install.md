@@ -15,6 +15,7 @@ All of which can be installed with pip, e.g.:
 sudo pip install pyzotero
 
 ##Grab the source code##
+Clone of download from https://github.com/OllyButters/papers
 
 ##API keys##
 Since we are using several APIs we need to register for a few of them and get some API keys.
