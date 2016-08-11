@@ -28,5 +28,5 @@ Can interact with google docs - not currently using this.
 sudo apt-get install python-gdata
 
 ###non-ASCII entities encoding###
-sudo pip install htmlentities
+sudo pip install htmlentities  
 sudo pip install unicodecsv
