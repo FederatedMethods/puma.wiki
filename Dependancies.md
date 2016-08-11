@@ -27,5 +27,5 @@ Can interact with google docs - not currently using this.
 
 sudo apt-get install python-gdata
 
-###Html Non-ASCII Entities Encoding###
+###html non-ASCII entities encoding###
 sudo pip install htmlentities
