@@ -4,6 +4,7 @@ Since we are using lots of data from lots of different sources we need to make s
 T&Cs: https://dev.elsevier.com/policy.html
 
 ##Academic Research##
+We can do academic research with the data, but we cannot make it publicly available. This means that the data we make available must not contain any scopus information in it. We can however let anyone use the pipeline, so once they have their own API key they can go and get the scopus data themselves.
 
 ##Showing Scopus cited-by counts on your website##
 Relevant points from the scopus website:
