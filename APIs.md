@@ -18,6 +18,13 @@ Used for drawing charts on the html pages.
 
 #PubMed
 Lots of extra metadata about the papers.
+To pull out any PubMed data the biopython library is needed:
+
+main docs here http://biopython.org/DIST/docs/tutorial/Tutorial.html#sec%3Aefetch
+
+http://www.nlm.nih.gov/bsd/licensee/elements_descriptions.html
+
+maybe useful info on field descriptions http://www.nlm.nih.gov/bsd/mms/medlineelements.html
 
 #WikiData
 Geocode first author institutes:
