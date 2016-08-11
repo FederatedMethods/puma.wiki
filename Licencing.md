@@ -1,0 +1,1 @@
+Since we are using lots of data from lots of different sources we need to make sure we are compliant with the relevant licences of each.
