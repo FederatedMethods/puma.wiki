@@ -26,3 +26,6 @@ sudo apt-get install python-requests
 Can interact with google docs - not currently using this.
 
 sudo apt-get install python-gdata
+
+###Html Non-ASCII Entities Encoding###
+sudo pip install htmlentities
