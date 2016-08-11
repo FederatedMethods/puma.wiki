@@ -1,5 +1,3 @@
-#Set up#
-
 ##Environment##
 Assuming a linux environment, it shouldn't matter too much which, but we've only developed/tested on recent versions of Ubuntu.
 
@@ -16,14 +14,17 @@ Over and above your base python install you will need to have the following
 All of which can be installed with pip, e.g.:
 sudo pip install pyzotero
 
-###Biopython###
-To pull out any PubMed data the biopython library is needed:
+##Grab the source code##
 
+##API keys##
+Since we are using several APIs we need to register for a few of them and get some API keys.
 
-main docs here
-http://biopython.org/DIST/docs/tutorial/Tutorial.html#sec%3Aefetch
+- Scopus 
+- Biopython
+- Google chart
 
-http://www.nlm.nih.gov/bsd/licensee/elements_descriptions.html
+Once you have these put them in the settings.ini file.
 
-maybe useful info on field descriptions
-http://www.nlm.nih.gov/bsd/mms/medlineelements.html
+##Run it!##
+From the command line do something like:
+./source/papers.py
