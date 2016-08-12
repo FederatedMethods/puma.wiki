@@ -8,6 +8,7 @@ Introduction
 Install
 - [[Install]]
 - [[Maintenance Instructions]]
+- [[New Study]]
 
 Reference
 - [[File tree]]
