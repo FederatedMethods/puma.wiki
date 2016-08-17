@@ -21,7 +21,10 @@ The coordinates need to be converted to cities and countries to be plotted on th
 ### Google Maps API Key Setup
 
 To setup and edit Google API keys you must use the google developers console [https://console.developers.google.com](https://console.developers.google.com).  
-After creating an account click the project dropdown in the top left and create a new project. After creating a project select `library` from the menu on the left. In the Google Maps APIs section select `Google Maps Geocoding API` and then click on `enable` at the top. The select `Credentials` from the menu on the left and click on `Create credentials` and then `API Key`. Create a new browser key and follow through the options. The API Key should not actually be used on a browser but that options allows you to create a key without specifying an IP address or website address which makes running the script from different IP addresses a problem.
+
+After creating an account click the "project" dropdown in the top left and create a new project. After creating a project select `library` from the menu on the left. In the Google Maps APIs section select `Google Maps Geocoding API` and then click on `enable` at the top. The select `Credentials` from the menu on the left and click on `Create credentials` and then `API Key`. Create a new browser key and follow through the options. The API Key should not actually be used on a browser but that options allows you to create a key without specifying an IP address or website address which makes running the script from different IP addresses a problem. 
+
+If this system is later changed to run on a single server then a server API key can be created with the appropriate IP address set and it can just replace the old browser key in the config file.
 
 # Author Network
 The best looking and easiest network graphs for this problem are force directed graphs. You put in the node data and connections data and it should arrange itself without having to give any position values for the nodes. Initially it was done in real time on the webpage using the d3 library. But with 2000+ author and 40000+ connections it became far to slow. The only solution to solve the time constraints is to pre-calculate the graph and provide a static image to the users. A very good program to do this with is [Gephi](https://gephi.org/).
