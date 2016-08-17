@@ -11,7 +11,8 @@ Citations:
 http://api.elsevier.com/content/search/scopus
 
 #Google Maps
-Used in combination withe Wikidata to geocode first author institutes.
+Used in combination with Wikidata to geocode first author institutes.
+(Look at the [Maintenance Instruction](https://github.com/OllyButters/papers/wiki/Maintenance-Instructions) page for instructions on how to create google API keys)
 
 #Google Charts
 Used for drawing charts on the html pages.
