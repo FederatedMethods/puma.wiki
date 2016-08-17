@@ -22,7 +22,7 @@ Since we are using several APIs we need to register for a few of them and get so
 
 - Scopus 
 - Biopython
-- Google chart
+- Google Maps
 
 Once you have these put them in the settings.ini file.
 
