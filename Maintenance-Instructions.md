@@ -19,6 +19,8 @@ The coordinates need to be converted to cities and countries to be plotted on th
 
 ### Google Maps API Key Setup
 
+To setup and edit Google API keys you must use the google developers console [https://console.developers.google.com](https://console.developers.google.com).
+
 # Author Network
 The best looking and easiest network graphs for this problem are force directed graphs. You put in the node data and connections data and it should arrange itself without having to give any position values for the nodes. Initially it was done in real time on the webpage using the d3 library. But with 2000+ author and 40000+ connections it became far to slow. The only solution to solve the time constraints is to pre-calculate the graph and provide a static image to the users. A very good program to do this with is [Gephi](https://gephi.org/).
 
