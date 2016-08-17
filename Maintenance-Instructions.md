@@ -17,6 +17,8 @@ There can be problems when the names of institutions are different in different 
 ## Google Address Lookup
 The coordinates need to be converted to cities and countries to be plotted on the different maps on the html pages. The google maps API takes in the coordinates and returns a breakdown of the address. The country and city are set in the big data object at the following indexes `['Extras']['country_code']` and `['Extras']['postal_town']`.
 
+### Google Maps API Key Setup
+
 # Author Network
 The best looking and easiest network graphs for this problem are force directed graphs. You put in the node data and connections data and it should arrange itself without having to give any position values for the nodes. Initially it was done in real time on the webpage using the d3 library. But with 2000+ author and 40000+ connections it became far to slow. The only solution to solve the time constraints is to pre-calculate the graph and provide a static image to the users. A very good program to do this with is [Gephi](https://gephi.org/).
 
