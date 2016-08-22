@@ -8,8 +8,8 @@ Introduction
 Install
 - [[Install]]
 - [[Configuration]]
-- [[Fixing errors]]
 - [[New Study]]
+- [[Fixing errors]]
 
 Reference
 - [[File tree]]
