@@ -7,6 +7,7 @@ Introduction
 
 Install
 - [[Install]]
+- [[Configuration]]
 - [[Fixing errors]]
 - [[New Study]]
 
