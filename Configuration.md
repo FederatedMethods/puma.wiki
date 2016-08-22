@@ -1,3 +1,7 @@
+All configuration is done by editing the config.ini file. 
+
+OUTLINE WHAT EACH SETTING DOES....
+
 # Institution Location (Geocode)
 There are 3 steps to getting an institution location.
 
