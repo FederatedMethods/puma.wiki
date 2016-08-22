@@ -17,7 +17,7 @@ There can be problems when the names of institutions are different in different 
 
 ### Coordinates Backup
 
-The problem with Wikidata is that after adding items they are moderated and can be deleted. This happened a lot of times during development and they do not give a reason for doing it. The is especially true for some of the old institutes that don't exist anymore and is therefore difficult to reference. The Wikidata route is the preferred data because it ensures data is up to data and can easily be corrected, but if adding an institute to Wikidata just isn't possible the coordinate data can be added to the `institute_coordinates.csv` file in the config folder. (Wikidata will override the csv file)
+A problem with Wikidata is that after adding items they are moderated and can be deleted. This happened a lot of times during development and they do not give a reason for doing it. The is especially true for some of the old institutes that don't exist anymore and is therefore difficult to reference. The Wikidata route is the preferred data because it ensures data is up to data and can easily be corrected, but if adding an institute to Wikidata just isn't possible the coordinate data can be added to the `institute_coordinates.csv` file in the config folder. (Wikidata will override the csv file)
 
 ## Google Address Lookup
 The coordinates need to be converted to cities and countries to be plotted on the different maps on the html pages. The google maps API takes in the coordinates and returns a breakdown of the address. The country and city are set in the big data object at the following indexes `['Extras']['country_code']` and `['Extras']['postal_town']`.
