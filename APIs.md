@@ -1,4 +1,4 @@
-We are using several APIs. 
+We are using several APIs. This page will give an overview of each API used and what for.
 
 #Altmetric
 Other stats to display on the web pages.
