@@ -14,4 +14,8 @@ The two Scopus pages show that these are two completely independent articles [Ar
 
 # Cause
 
+Initially I thought that it must be that Scopus has the wrong DOI values recorded but I went to the journals webpage for the articles [Article 1](http://www.nature.com/ng/journal/v29/n1/full/ng714.html) and [Article 2](http://www.nature.com/ng/journal/v42/n12/full/ng.714.html) which listed them as having the same DOI. This seems to be a problem for the other journals as well. So the problem appears to be coming from the journals themselves rather than from Scopus.
+
 # Temporary Solution
+
+As a temporary fix the Scopus requests are now done using the PMID first and then the DOI and this has brought the number of errors down from 9 to 2 although the duplicated DOI problem still remains.
