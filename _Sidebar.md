@@ -5,7 +5,7 @@ Introduction
 - [[Infrastructure overview]]
 - [[APIs]]
 
-Install
+Install and run
 - [[Install]]
 - [[Configuration]]
 - [[New Study]]
