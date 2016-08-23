@@ -40,6 +40,8 @@ If this system is later changed to run on a single server then a server API key 
 
 ## Logging
 
+`loglevel` set the log level.
+
 ## Metrics
 
 For some calculations on the metrics page the `metrics_study_start_year` and `metrics_study_current_year` need to be set appropriately.
