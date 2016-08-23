@@ -9,6 +9,7 @@ Install and run
 - [[Install]]
 - [[Configuration]]
 - [[New Study]]
+- [[Local Extra Data]]
 - [[Fixing errors]]
 
 Reference
