@@ -1,3 +1,5 @@
+To get particular parts of the script to work you might have to make small changes to some files.
+
 # Institution Cleaning
 
 Affiliation names need to be "cleaned" so that wikidata queries can be performed. The cleaning code is in `/source/clean/clean.py`. Clean institution names need to be added manually. The cleaning file is `/config/institute_cleaning.csv`. There is a section for email addresses and for institution names. The clean names are in the right hand column.
