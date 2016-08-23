@@ -12,13 +12,19 @@ The project `name` sets the main title on the html pages. The `short_name` sets 
 
 The `colour_hex_primary` and `colour_hex_secondary` allows the sites colour scheme to be changed in one place. The primary colour is the main colour used for the sites top bar and other headings. The secondary colour is used on some graphs.
 
-`header_image_url` is the address of the image in the top header bar. `header_institution` is the title that is displayed when a user hovers over the image. `header_institution_url` is the address the user is taken to when they click on the image.
+`header_image_url` is the address of the image in the top header bar.  
+`header_institution` is the title that is displayed when a user hovers over the image.  
+`header_institution_url` is the address the user is taken to when they click on the image.
 
-`side_image_url` is the address of the image on the left below the navigation menu. `side_image_link` is the address the user is take to when they click on the image.
+`side_image_url` is the address of the image on the left below the navigation menu.  
+`side_image_link` is the address the user is take to when they click on the image.
 
 ## Scopus
 
-`scopus_force_citation_update` forces the script to ignore the cache and get new citation data. `scopus_api_key` is the API key used for getting citation data from Scopus. `scopus_citation_max_age_days` is the maximum age in days that a citation count will not be overridden (This value applies to Scopus and EuropePMC citation counts). `scopus_run_citation` is a flag that decides whether to run the add.citations.citations script (The EuropePMC citations are retrieved as part of the add.citations script so that is also affected by this flag).
+`scopus_force_citation_update` forces the script to ignore the cache and get new citation data.  
+`scopus_api_key` is the API key used for getting citation data from Scopus.  
+`scopus_citation_max_age_days` is the maximum age in days that a citation count will not be overridden (This value applies to Scopus and EuropePMC citation counts).  
+`scopus_run_citation` is a flag that decides whether to run the add.citations.citations script (The EuropePMC citations are retrieved as part of the add.citations script so that is also affected by this flag).
 
 ## Google Chart API
 
