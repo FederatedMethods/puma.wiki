@@ -26,9 +26,17 @@ The `colour_hex_primary` and `colour_hex_secondary` allows the sites colour sche
 `scopus_citation_max_age_days` is the maximum age in days that a citation count will not be overridden (This value applies to Scopus and EuropePMC citation counts).  
 `scopus_run_citation` is a flag that decides whether to run the add.citations.citations script (The EuropePMC citations are retrieved as part of the add.citations.citations script so that is also affected by this flag).
 
-## Google Chart API
+## Google APIs
 
 It might make sense to use different API keys for different studies depending on the request quotas for the different APIs. For some APIs, e.g. google maps, the quota is for your google account not individual API keys so having separate API keys on the same account will not help (Look at the [Maintenance Instruction](https://github.com/OllyButters/papers/wiki/Maintenance-Instructions) page for instructions on how to get google API keys).
+
+### Google Maps API Key Setup
+
+To setup and edit Google API keys you must use the google developers console [https://console.developers.google.com](https://console.developers.google.com).  
+
+After creating an account click the "project" dropdown in the top left and create a new project. After creating a project select `library` from the menu on the left. In the Google Maps APIs section select `Google Maps Geocoding API` and then click on `enable` at the top. The select `Credentials` from the menu on the left and click on `Create credentials` and then `API Key`. Create a new browser key and follow through the options. The API Key should not actually be used on a browser but that options allows you to create a key without specifying an IP address or website address which makes running the script from different IP addresses a problem. 
+
+If this system is later changed to run on a single server then a server API key can be created with the appropriate IP address set and it can just replace the old browser key in the config file.
 
 ## Logging
 
@@ -63,14 +71,6 @@ A problem with Wikidata is that after adding items they are moderated and can be
 
 ## Google Address Lookup
 The coordinates need to be converted to cities and countries to be plotted on the different maps on the html pages. The google maps API takes in the coordinates and returns a breakdown of the address. The country and city are set in the big data object at the following indexes `['Extras']['country_code']` and `['Extras']['postal_town']`.
-
-### Google Maps API Key Setup
-
-To setup and edit Google API keys you must use the google developers console [https://console.developers.google.com](https://console.developers.google.com).  
-
-After creating an account click the "project" dropdown in the top left and create a new project. After creating a project select `library` from the menu on the left. In the Google Maps APIs section select `Google Maps Geocoding API` and then click on `enable` at the top. The select `Credentials` from the menu on the left and click on `Create credentials` and then `API Key`. Create a new browser key and follow through the options. The API Key should not actually be used on a browser but that options allows you to create a key without specifying an IP address or website address which makes running the script from different IP addresses a problem. 
-
-If this system is later changed to run on a single server then a server API key can be created with the appropriate IP address set and it can just replace the old browser key in the config file.
 
 # Author Network
 The best looking and easiest network graphs for this problem are force directed graphs. You put in the node data and connections data and it should arrange itself without having to give any position values for the nodes. Initially it was done in real time on the webpage using the d3 library. But with 2000+ author and 40000+ connections it became far to slow. The only solution to solve the time constraints is to pre-calculate the graph and provide a static image to the users. A very good program to do this with is [Gephi](https://gephi.org/).
