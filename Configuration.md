@@ -49,6 +49,3 @@ There are lots of customisation options.
 To export it as a image got to `File > Export > SVG/PDF/PNG file`. Select PNG and then in options you need to make is sufficently large that the text can actually be read. I went for something about 15000x15000 pixels. The should be changed depending on how wide the graph is compared to its height.
 
 This then needs to be placed as `/html/authornetwork/author_network2.png` to appear on the webpage.
-
-# Stop Words
-Stop words are used for the abstract word analysis to filter out irrelevant words such as "and" and "the". The stop words file path is `/config/stopwords`. To add a word just type the word onto a new line. Comments can be created using the `|` symbol.
