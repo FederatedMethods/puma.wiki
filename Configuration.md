@@ -38,6 +38,8 @@ For some calculations on the metrics page the `metrics_study_start_year` and `me
 
 ## Pages
 
+You may choose to hide or display certain pages. The options in this section let you hide specific ones. It does not prevent the page from being generated. It just doesn't show the page on the navigation menu.
+
 # Institution Location (Geocode)
 There are 3 steps to getting an institution location.
 
