@@ -4,7 +4,7 @@ OUTLINE WHAT EACH SETTING DOES....
 
 # Config File
 
-The config files called something like config.ini has several variables that need to be changed.
+The config files called something like config.ini has several variables that need to be changed. This allows the script to run for different studies.
 
 ## Project Details
 
