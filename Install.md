@@ -28,4 +28,4 @@ Once you have these put them in the settings.ini file.
 
 ##Run it!##
 From the command line do something like:
-./source/papers.py
+`./source/papers.py`
