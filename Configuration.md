@@ -24,7 +24,7 @@ The `colour_hex_primary` and `colour_hex_secondary` allows the sites colour sche
 `scopus_force_citation_update` forces the script to ignore the cache and get new citation data.  
 `scopus_api_key` is the API key used for getting citation data from Scopus.  
 `scopus_citation_max_age_days` is the maximum age in days that a citation count will not be overridden (This value applies to Scopus and EuropePMC citation counts).  
-`scopus_run_citation` is a flag that decides whether to run the add.citations.citations script (The EuropePMC citations are retrieved as part of the add.citations script so that is also affected by this flag).
+`scopus_run_citation` is a flag that decides whether to run the add.citations.citations script (The EuropePMC citations are retrieved as part of the add.citations.citations script so that is also affected by this flag).
 
 ## Google Chart API
 
