@@ -22,7 +22,7 @@ Since we are using several APIs we need to register for a few of them and get so
 
 - Scopus 
 - Biopython
-- Google Maps
+- Google Maps [(How to get a key)](https://github.com/OllyButters/papers/wiki/Configuration#google-maps-api-key-setup)
 
 Once you have these put them in the settings.ini file.
 
