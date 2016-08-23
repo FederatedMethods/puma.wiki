@@ -19,3 +19,5 @@ Initially I thought that it must be that Scopus has the wrong DOI values recorde
 # Temporary Solution
 
 As a temporary fix the Scopus requests are now done using the PMID first and then the DOI and this has brought the number of errors down from 9 to 2 although the duplicated DOI problem still remains.
+
+I have sent a support ticket to Nature Genetics (They seem to be most effected).
