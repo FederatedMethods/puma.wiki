@@ -24,7 +24,8 @@ Since we are using several APIs we need to register for a few of them and get so
 - Biopython
 - Google Maps [(get key)](https://github.com/OllyButters/papers/wiki/Configuration#google-maps-api-key-setup)
 
-Once you have these put them in the settings.ini file.
+##Configuration##
+Once you have the keys you need to place them in the configuration file and set the appropriate configuration settings. The guide for this can be found [here](https://github.com/OllyButters/papers/wiki/Configuration).
 
 ##Run it!##
 From the command line go to the `/source` directory and execute `./papers`
