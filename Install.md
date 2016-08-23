@@ -27,5 +27,4 @@ Since we are using several APIs we need to register for a few of them and get so
 Once you have these put them in the settings.ini file.
 
 ##Run it!##
-From the command line do something like:
-`./source/papers.py`
+From the command line go to the `/source` directory and execute `./papers`
