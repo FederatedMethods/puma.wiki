@@ -53,6 +53,7 @@ You may choose to hide or display certain pages. The options in this section let
 
 
 VVV TO REMOVE VVV
+**Need to check if these have been added elsewhere.**
 
 # Institution Location (Geocode)
 There are 3 steps to getting an institution location.
