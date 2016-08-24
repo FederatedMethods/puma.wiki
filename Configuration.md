@@ -1,10 +1,8 @@
-All configuration is done by editing the config.ini file. 
-
-OUTLINE WHAT EACH SETTING DOES....
+All configuration is done by editing the config file. 
 
 # Config File
 
-The config files called something like config.ini has several variables that need to be changed. This allows the script to run for different studies.
+The config file is called something like config.ini has several variables that need to be changed. This allows the script to run for different studies. The path of the config file to be used can be changed in `/source/config/config.py`.
 
 ## Project Details
 
