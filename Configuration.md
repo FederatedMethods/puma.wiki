@@ -26,7 +26,7 @@ The `colour_hex_primary` and `colour_hex_secondary` allows the sites colour sche
 
 ## Google APIs
 
-It might make sense to use different API keys for different studies depending on the request quotas for the different APIs. For some APIs, e.g. google maps, the quota is for your google account not individual API keys so having separate API keys on the same account will not help (Look at the [Maintenance Instruction](https://github.com/OllyButters/papers/wiki/Maintenance-Instructions) page for instructions on how to get google API keys).
+It might make sense to use different API keys for different studies depending on the request quotas for the different APIs. For some APIs, e.g. google maps, the quota is for your google account not individual API keys so having separate API keys on the same account will not help.
 
 ### Google Maps API Key Setup
 
