@@ -1,13 +1,14 @@
 The file tree looks a little like:
 
     - cache*
-    -- processed
-    --- merged    <- Intermediate files
-    -- raw        <- Raw copies of cached data
-    --- doi
-    --- pubmed
-    --- zotero
-    -- geodata
+    -- <study short name>
+    --- processed
+    ---- merged    <- Intermediate files
+    --- raw        <- Raw copies of cached data
+    ---- doi
+    ---- pubmed
+    ---- zotero
+    --- geodata
     - config
     - data*        <- Outputed csv files etc
     - html*        <- Outputed html files
