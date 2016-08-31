@@ -1,4 +1,4 @@
-Given that we are harvesting data from lots of sources there are bound to be missing bits of data that need to be dealt with. Common missing data are:
+Given that we are harvesting data from lots of sources there are bound to be missing bits of data that need to be dealt with. Common missing data errors are:
 
 - Institute X not on wikidata
 - Date missing
