@@ -6,7 +6,7 @@ Affiliation names need to be "cleaned" so that wikidata queries can be performed
 
 # Institute Coordinates Backup
 
-A problem with Wikidata is that after adding items they are moderated and can be deleted. This happened a lot during development and they do not give a reason for doing it. The is especially true for some of the old institutes that don't exist anymore and is therefore difficult to reference. The Wikidata route is the preferred data because it ensures data is up to data and can easily be corrected, but if adding an institute to Wikidata just isn't possible the coordinate data can be added to the `institute_coordinates.csv` file in the config folder. (Wikidata will override the csv file)
+A problem with Wikidata is that after adding items they are moderated and can be deleted. This happened a lot during development and they do not give a reason for doing it. This is especially true for some of the old institutes that don't exist anymore because is therefore difficult to reference. The Wikidata route is the preferred data because it ensures data is up to data and can easily be corrected, but if adding an institute to Wikidata just isn't possible the coordinate data can be added to the `institute_coordinates.csv` file in the config folder. (Wikidata items will override the csv file)
 
 # Stop Words
 
