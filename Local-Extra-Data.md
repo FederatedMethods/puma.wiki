@@ -1,4 +1,4 @@
-To get particular parts of the script to work you might have to make small changes to some files.
+To get particular parts of the script to work you might have to make small additions to some files.
 
 # Institution Cleaning
 
