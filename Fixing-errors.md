@@ -18,5 +18,6 @@ Sometimes adding institutes to Wikidata can be a problem. More information on th
 
 Some data can be missing from the data sources (for example, dates). This is solved by entering structured data into the notes field on Zotero. This is then parsed by the script. The data needs to be in the format `<key>=<value>\\<key>=<value>`. Key value pairs are separated by a double backslash (possibly change this to a carriage return if Zotero allows this). This string is then directly copied into the paper object as the value for the dictionary item "notes". The first cleaning phase of the script then parses this string and replaces the item "notes" with a dictionary containing the key value pairs.
 
-## Date missing
-## Clean institute missing
+## Date missing and Clean institute missing
+
+An example would be `date=01/01/1970\\institution=University of Bristol`
