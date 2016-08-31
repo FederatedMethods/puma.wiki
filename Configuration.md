@@ -50,7 +50,7 @@ You may choose to hide or display certain pages. The options in this section let
 
 
 
-VVV TO REMOVE VVV
+VVV TO MOVE VVV
 **Need to check if these have been added elsewhere.**
 
 # Institution Location (Geocode)
