@@ -8,7 +8,7 @@ The config file is called something like config.ini has several variables that n
 
 The project `name` sets the main title on the html pages. The `short_name` sets the file paths for the cache and html outputs.
 
-The `colour_hex_primary` and `colour_hex_secondary` allows the sites colour scheme to be changed in one place. The primary colour is the main colour used for the sites top bar and other headings. The secondary colour is used on some graphs.
+The `colour_hex_primary` and `colour_hex_secondary` allows the sites colour scheme to be changed in one place. The primary colour is the main colour used for the sites top bar and other headings. The secondary colour is used on some charts.
 
 `header_image_url` is the address of the image in the top header bar.  
 `header_institution` is the title that is displayed when a user hovers over the image.  
