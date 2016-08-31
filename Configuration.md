@@ -6,7 +6,7 @@ The config file is called something like config.ini has several variables that n
 
 ## Project Details
 
-The project `name` sets the main title on the html pages. The `short_name` sets the file paths for templates and html outputs.
+The project `name` sets the main title on the html pages. The `short_name` sets the file paths for the cache and html outputs.
 
 The `colour_hex_primary` and `colour_hex_secondary` allows the sites colour scheme to be changed in one place. The primary colour is the main colour used for the sites top bar and other headings. The secondary colour is used on some graphs.
 
