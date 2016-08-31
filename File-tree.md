@@ -12,6 +12,7 @@ The file tree looks a little like:
     - config
     - data*        <- Outputed csv files etc
     - html*        <- Outputed html files
+    -- <study short name>
     - inputs
     - log*
     - source        <- All the source code
@@ -21,6 +22,5 @@ The file tree looks a little like:
     -- clean        <- Clean up the metadata
     -- get          <- Get the metadata
     -- html         <- Make the static html files
-    --- <study short name>
 
 Folders with a * next to them get generated when the program runs, and can be safely deleted. Although deleting the cache will make the next run take much longer.
