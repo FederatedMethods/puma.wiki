@@ -13,3 +13,6 @@ New wikidata items can be added through a link on the left sidebar ([New Wikidat
 There can be problems when the names of institutions are different in different languages. For example, the Technische Universität München was originally listed on wikidata under its German name but on English google is is referred to as Technical University of Munich. This is a problem because the query attempts an exact match with the English label. The script should be able to handle the special characters, such as ü, but you need to be careful when deciding what name to put into the institute cleaning file.
 
 Sometimes adding institutes to Wikidata can be a problem. More information on this can be found [here](https://github.com/OllyButters/papers/wiki/Local-Extra-Data#institute-coordinates-backup).
+
+# Clean institute missing
+# Date missing
