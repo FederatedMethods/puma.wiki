@@ -4,6 +4,8 @@ Given that we are harvesting data from lots of sources there are bound to be mis
 - Date missing
 - Clean institute missing
 
+If you can't find what you're looking for on this page check [here](https://github.com/OllyButters/papers/wiki/Local-Extra-Data) for information on local data required to run the script.
+
 # Institute X not on Wikidata
 
 The wikidata lookup uses a SPARQL query to get the coordinates of an institution. The name of the institution on wikidata must exactly match the clean institution name for it to be found. The SPARQL returns the wikidata id for the institution. This is then used to do an API request to get all the data for the object. The property of interest is P625 which is the coordinate location of the wikidata item. Sometimes the location of the institution is not its own statement and instead the P625 property is part of the headquarters (P159) statement.
