@@ -1,4 +1,4 @@
-To get particular parts of the script to work you might have to make small additions to some files.
+There are several parts of the script that require additional local data. These may require some small additions in order to get the script to work properly for all papers. These tend to be related to issues where data is missing.
 
 # Institution Cleaning
 
