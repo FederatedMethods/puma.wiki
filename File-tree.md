@@ -1,7 +1,7 @@
 The file tree looks a little like:
 
     - cache*
-    -- <study short name>
+    -- <short_name>
     --- processed
     ---- merged    <- Intermediate files
     --- raw        <- Raw copies of cached data
@@ -12,7 +12,7 @@ The file tree looks a little like:
     - config
     - data*        <- Outputed csv files etc
     - html*        <- Outputed html files
-    -- <study short name>
+    -- <short_name>
     - inputs
     - log*
     - source        <- All the source code
