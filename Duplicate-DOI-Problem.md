@@ -21,3 +21,8 @@ Initially I thought that it must be that Scopus has the wrong DOI values recorde
 As a temporary fix the Scopus requests are now done using the PMID first and then the DOI and this has brought the number of errors down from 9 to 2 although the duplicated DOI problem still remains.
 
 I have sent a support ticket to Nature Genetics (They seem to be most effected).
+
+**UPDATE**
+I have heard back from nature and they have pointed out the DOIs are different. One DOI has a "." between ng and 714 and the other does not. Knowing this I played around with the Scopus API request string and it appears that they ignore all punctuation from the DOI when you make a request.
+
+I have contacted Scopus and they have passed the issue on to their support team. But if it is not something they can change then I think the solution will be to look through the data that is returned by the request and try to match the DOIs to get the correct paper.
