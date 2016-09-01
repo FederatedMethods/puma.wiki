@@ -91,4 +91,4 @@ There are lots of customisation options.
 
 To export it as a image got to `File > Export > SVG/PDF/PNG file`. Select PNG and then in options you need to make is sufficently large that the text can actually be read. I went for something about 15000x15000 pixels. The should be changed depending on how wide the graph is compared to its height.
 
-This then needs to be placed as `/config/<short study name>_author_network.png` in order to be copied into the html pages.
+This then needs to be placed as `/config/<short_name>_author_network.png` in order to be copied into the html pages.
