@@ -1,4 +1,4 @@
-There are several parts of the script that require additional local data. These may require some small additions in order to get the script to work properly for all papers. If you can't see the way to resolve the issue on this page click [here](https://github.com/OllyButters/papers/wiki/Fixing-errors) where you will be able to see what to do when data is missing for online abstract libraries (e.g. publication date).
+There are several parts of the script that require additional local data. These may require some small additions in order to get the script to work properly for all papers. If you can't see the way to resolve an issue on this page click [here](https://github.com/OllyButters/papers/wiki/Fixing-errors) where you will be able to see what to do when data is missing for online abstract libraries (e.g. publication date).
 
 # Institution Cleaning
 
