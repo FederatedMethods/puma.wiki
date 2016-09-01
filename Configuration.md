@@ -32,7 +32,7 @@ It might make sense to use different API keys for different studies depending on
 
 To setup and edit Google API keys you must use the google developers console [https://console.developers.google.com](https://console.developers.google.com).  
 
-After creating an account click the "project" dropdown in the top left and create a new project. After creating a project select `library` from the menu on the left. In the Google Maps APIs section select `Google Maps Geocoding API` and then click on `enable` at the top. The select `Credentials` from the menu on the left and click on `Create credentials` and then `API Key`. Create a new browser key and follow through the options. The API Key should not actually be used on a browser but that options allows you to create a key without specifying an IP address or website address which makes running the script from different IP addresses a problem. 
+After creating an account click the "project" dropdown in the top left and create a new project. After creating a project select `library` from the menu on the left. In the Google Maps APIs section select `Google Maps Geocoding API` and then click on `enable` at the top. The select `Credentials` from the menu on the left and click on `Create credentials` and then `API Key`. Create a new browser key and follow through the options. The API Key will not actually be used on a browser but that options allows you to create a key without specifying an IP address or website address which makes running the script from different IP addresses a problem. 
 
 If this system is later changed to run on a single server then a server API key can be created with the appropriate IP address set and it can just replace the old browser key in the config file.
 
@@ -42,7 +42,7 @@ If this system is later changed to run on a single server then a server API key 
 
 ## Metrics
 
-For some calculations on the metrics page the `metrics_study_start_year` and `metrics_study_current_year` need to be set appropriately.
+Some calculations on the metrics page require the `metrics_study_start_year` and `metrics_study_current_year` need to be set appropriately.
 
 ## Pages
 
