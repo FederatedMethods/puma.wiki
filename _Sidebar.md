@@ -20,3 +20,4 @@ Reference
 
 Misc
 - [[Other data providers]]
+- [[Author Network Diagram]]
