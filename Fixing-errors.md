@@ -4,7 +4,7 @@ Given that we are harvesting data from lots of sources there are bound to be mis
 - Date missing
 - Clean institute missing
 
-If you can't find what you're looking for on this page check [here](https://github.com/OllyButters/papers/wiki/Local-Extra-Data) for information on local data required to run the script.
+If you can't find what you're looking for on this page check [here](https://github.com/OllyButters/papers/wiki/Local-Extra-Data) for information on local data required to run the script. Sometimes you might get errors if some required local data is missing.
 
 # Institute X not on Wikidata
 
