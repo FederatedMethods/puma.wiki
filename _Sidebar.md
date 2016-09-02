@@ -20,4 +20,3 @@ Reference
 
 Misc
 - [[Other data providers]]
-- [[Duplicate DOI Problem]]
