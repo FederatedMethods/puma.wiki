@@ -15,3 +15,5 @@ Stop words are used for the abstract word analysis to filter out irrelevant word
 # Executive Committee
 
 On the lists of papers a message will appear to notify a user that at least one author for a publication was on the cohort executive committee when it was published. To edit the list of committee members the file is located in `/config/<short name>_exec_members.csv`. The first column is the start date, the second is end date and the final column is the name which should be surname and first initial to match the clean name. If the person is currently on the committee then you should leave the second column blank. You can have multiple rows for a single person if they were on the committee on two separate occasions.
+
+If you do not want to use this feature you will still need to create a blank csv file otherwise the script will fail.
