@@ -17,3 +17,8 @@ The logic here is that the pipeline can then deal with the refereed and not refe
 Go to Settings > Feed/API
 
 Create a key that has read only access to the group library. Make sure not to give access to anything else - your personal library or any other groups you may belong to.
+
+
+## Putting information into zotero
+Probably need to write a section on this!
+One point to note is that exporting/importing the data doesn't work with the zotero RDF file format - use BiBTex instead.
