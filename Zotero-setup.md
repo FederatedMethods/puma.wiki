@@ -1,7 +1,7 @@
 The initial list of publications comes from Zotero, so that needs to be set up first.
 
 ## Create a group
-Call it whatever you want. Note this should be a group library and not a personal library.
+Call it whatever you want, add some blurb/images if you want. Note this should be a group library and not a personal library.
 
 ## Create some collections
 Make a hierarchy of collections in the group library. We have gone with:
