@@ -1,8 +1,10 @@
 The initial list of publications comes from Zotero, so that needs to be set up first.
 
-Create a group, call it whatever you want.
+## Create a group
+Call it whatever you want. Note this should be a group library and not a personal library.
 
-Create a hierarchy in the group library. We have gone with:
+## Create some collections
+Make a hierarchy of collections in the group library. We have gone with:
 - Abandoned
 - Published
 -- Refereed
