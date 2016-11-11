@@ -24,6 +24,12 @@ The `colour_hex_primary` and `colour_hex_secondary` allows the sites colour sche
 `scopus_citation_max_age_days` is the maximum age in days that a citation count can sit in the cache before it is classes as out of date and is overwritten (This value applies to Scopus and EuropePMC citation counts).  
 `scopus_run_citation` is a flag that decides whether or not to allow the add.citations.citations script to run (The EuropePMC citations are retrieved as part of the add.citations.citations script so that is also affected by this flag).
 
+## Zotero API
+`url` 
+`api_key`
+
+## Pubmed API
+
 ## Google APIs
 
 It might make sense to use different API keys for different studies depending on the request quotas for the different APIs. For some APIs, e.g. google maps, the quota is for your google account not individual API keys so having separate API keys on the same account will not help.
