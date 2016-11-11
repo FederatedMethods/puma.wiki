@@ -6,6 +6,7 @@ Introduction
 - [[APIs]]
 
 Install and run
+- [[Zotero setup]]
 - [[Install]]
 - [[Configuration]]
 - [[New Study]]
