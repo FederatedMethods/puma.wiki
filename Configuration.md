@@ -25,10 +25,10 @@ The `colour_hex_primary` and `colour_hex_secondary` allows the sites colour sche
 `scopus_run_citation` is a flag that decides whether or not to allow the add.citations.citations script to run (The EuropePMC citations are retrieved as part of the add.citations.citations script so that is also affected by this flag).
 
 ## Zotero API
-- `zotero_api_key`
-- `zotero_collection`
-- `zotero_id`
-- `zotero_type`
+- `zotero_api_key` - Get this from the zotero webpages (see [zotero set up]).
+- `zotero_collection` - Which set of publications you are interested in, get from the URL, might look like VRFSSMRQ.
+- `zotero_type` - Probably 'group'
+- `zotero_id` - The ID of the type above. In the URL, e.g. 811126
 
 ## Pubmed API
 
