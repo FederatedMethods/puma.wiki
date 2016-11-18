@@ -23,3 +23,6 @@ Some data can be missing from the data sources (for example, dates). This is sol
 ## Date missing and Clean institute missing
 
 An example would be `date=01/01/1970\\institution=University of Bristol`
+
+# Multiple Papers Found for DOI
+This is a frustrating one - scopus ignores punctuation in queries, so this makes DOIs ambiguous in some cases. This means, for example, that the results for 10.1038/ng.714 and 10.1038/ng714 are returned together. To fix this when multiple results are returned then only papers with exact matching DOIs are counted. If there are multiple matches, in the case where they are multiple records for a paper, then the citation counts are added together if the titles also match.
