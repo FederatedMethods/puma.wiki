@@ -24,3 +24,5 @@ Probably need to write a section on this!
 One point to note is that exporting/importing the data doesn't work with the zotero RDF file format - use BiBTex instead.
 
 The best way to use zotero is with the firefox plugin, so install that first. This will give access to features like adding a publication by just using the DOI.
+
+It is important to add the publication my PMID if you can - that adds the PMID to the notes field, if you add it by DOI then it will not get the PMID from anywhere, so the lookup to PubMed later will fail.
