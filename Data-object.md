@@ -2,31 +2,6 @@ Pretty much everything is based on the data object we build early on. It is this
 
     [
         {
-            "IDs" : {
-                "hash":
-                "DOI":
-                "PMID":
-                "zotero":
-             }
-             "Extras" : {
-                "CleanInstitute":
-                "Citations":
-                "LatLong": {
-                    "Lat":
-                    "Long":
-                 }
-             }
-             all the other fields... 
-        },
-        {next paper},
-        {next paper}
-    ]
-
-
------------------
-
-    [
-        {
             IDs:
             {
                 hash:
@@ -34,7 +9,7 @@ Pretty much everything is based on the data object we build early on. It is this
                 zotero:
                 DOI:
             }
-            clean:                   <- Cleaned, gold standard data that gets used in analysis and webpages
+            clean:                   <- Cleaned, gold standard data
             {
                 first_author:
                 {
@@ -58,7 +33,7 @@ Pretty much everything is based on the data object we build early on. It is this
                     scopus:
                     {
                         count
-                        age                <-- Need to keep track of how old the citation are
+                        age
                     }
                     PMC:
                     {
@@ -68,7 +43,7 @@ Pretty much everything is based on the data object we build early on. It is this
                 }
                 keywords:
                 {
-                    mesh:                 <-- Structure in mesh terms, not in general keywords
+                    mesh:
                     {
                         term
                         major
@@ -96,5 +71,8 @@ Pretty much everything is based on the data object we build early on. It is this
                  pubmed
                  doi
              }
-         }
+         },
+         {Next paper},
+         {Next paper},
+         {etc}
     ]
