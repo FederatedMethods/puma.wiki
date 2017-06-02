@@ -50,7 +50,12 @@ Pretty much everything is based on the data object we build early on. It is this
                     }
                     other
                 }
-                journal
+                journal:
+                {
+                    journal_name
+                    volume
+                    issue
+                }
             }
             merged:                   <-- Entire output of collate
             {
