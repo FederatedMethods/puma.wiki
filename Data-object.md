@@ -25,11 +25,11 @@ Pretty much everything is based on the data object we build early on. It is this
 
 -----------------
 
- [
-     {
-         'IDs':{
-             'hash':
-             'PMID':
+    [
+        {
+            'IDs':{
+                'hash':
+                'PMID':
   - zotero ID
   - DOI
 - clean                   <- Cleaned, gold standard data that gets used in analysis and webpages
