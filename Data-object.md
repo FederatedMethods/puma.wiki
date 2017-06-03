@@ -8,6 +8,7 @@ Pretty much everything is based on the data object we build early on. It is this
                 PMID:
                 zotero:
                 DOI:
+                scopus:
             }
             clean:                   <- Cleaned, gold standard data
             {
