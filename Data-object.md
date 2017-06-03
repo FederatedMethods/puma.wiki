@@ -26,7 +26,12 @@ Pretty much everything is based on the data object we build early on. It is this
                     postal_town
                     country_code
                 }
-                year_published
+                clean_date:
+                {
+                    year
+                    month
+                    day
+                }
                 title
                 abstract
                 citations:
