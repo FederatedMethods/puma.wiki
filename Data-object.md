@@ -33,12 +33,12 @@ Pretty much everything is based on the data object we build early on. It is this
                     scopus:
                     {
                         count
-                        age
+                        date_downloaded
                     }
                     PMC:
                     {
                         count
-                        age
+                        date_downloaded
                     }
                 }
                 keywords:
