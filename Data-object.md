@@ -17,7 +17,20 @@ Pretty much everything is based on the data object we build early on. It is this
                     name
                     institute
                 }
-                full_author_list
+                full_author_list:
+                [
+                    {
+                        affiliation:
+                        [
+                            {
+                                name
+                            }
+                        ]
+                        given
+                        family
+                        clean
+                    }
+                }
                 location:
                 {
                     clean_institute
