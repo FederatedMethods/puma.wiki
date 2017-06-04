@@ -12,11 +12,6 @@ Pretty much everything is based on the data object we build early on. It is this
             }
             clean:                   <- Cleaned, gold standard data
             {
-                first_author:
-                {
-                    name
-                    institute
-                }
                 full_author_list:
                 [
                     {
