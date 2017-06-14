@@ -25,7 +25,7 @@ Some data can be missing from the data sources (for example, dates). This is sol
 ## Allowed key-value pairs (with examples) are:
 
     date:01/01/1970
-    institution=University of Bristol
+    clean_institute=University of Bristol
 
 
 # Multiple Papers Found for DOI
