@@ -27,7 +27,7 @@ Some data can be missing from the data sources (for example, dates). This is sol
     date:01/01/1970
     clean_institute:University of Bristol
 
-Note that clean_institute is here, but the first author affiliation is not, I figure this makes sense.
+Note that clean_institute is here, but the first author affiliation is not, I figure this makes sense. Also note that these are a last resort when trying to figure out the values - THEY DO NOT OVERRIDE VALUES FROM ELSEWHERE.
 
 
 # Multiple Papers Found for DOI
