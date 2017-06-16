@@ -1,23 +1,23 @@
 We are using several APIs. This page will give an overview of each API used and what for.
 
-#Altmetric
+# Altmetric
 Other stats to display on the web pages.
 
-#DOI.org
+# DOI.org
 Lots of extra metadata about the papers.
 
-#Elsevier/Scopus
+# Elsevier/Scopus
 Citations:
 http://api.elsevier.com/content/search/scopus
 
-#Google Maps
+# Google Maps
 Used in combination with Wikidata to geocode first author institutes.
 (Look at the [Maintenance Instruction](https://github.com/OllyButters/papers/wiki/Maintenance-Instructions) page for instructions on how to create google API keys)
 
-#Google Charts
+# Google Charts
 Used for drawing charts on the html pages.
 
-#PubMed
+# PubMed
 Lots of extra metadata about the papers.
 To pull out any PubMed data the biopython library is needed:
 
@@ -27,9 +27,9 @@ http://www.nlm.nih.gov/bsd/licensee/elements_descriptions.html
 
 maybe useful info on field descriptions http://www.nlm.nih.gov/bsd/mms/medlineelements.html
 
-#WikiData
+# WikiData
 Geocode first author institutes:
 https://query.wikidata.org/
 
-#Zotero
+# Zotero
 The source of the list of papers.
