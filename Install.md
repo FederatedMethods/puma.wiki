@@ -1,7 +1,7 @@
-##Environment##
+# Environment
 Assuming a linux environment, it shouldn't matter too much which, but we've only developed/tested on recent versions of Ubuntu.
 
-##Additional python modules##
+# Additional python modules
 Over and above your base python install you will need to have the following 
 
 - pyzotero
@@ -16,18 +16,18 @@ sudo pip install pyzotero
 
 If you get compilation errors with pip then it might be because you need to install the python-dev package (e.g. sudo apgt-get install python-dev).
 
-##Grab the source code##
+# Grab the source code
 Clone of download from https://github.com/OllyButters/papers
 
-##API keys##
+# API keys
 Since we are using several APIs we need to register for a few of them and get some API keys.
 
 - Scopus 
 - Biopython
 - Google Maps [(get key)](https://github.com/OllyButters/papers/wiki/Configuration#google-maps-api-key-setup)
 
-##Configuration##
+# Configuration
 Once you have the keys you need to place them in the configuration file and set the appropriate configuration settings. The guide for this can be found [here](https://github.com/OllyButters/papers/wiki/Configuration).
 
-##Run it!##
+# Run it!
 From the command line execute `./source/papers.py`
