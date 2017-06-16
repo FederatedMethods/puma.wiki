@@ -18,7 +18,7 @@ Names of institutes change all the time (especially over the lifetime of long st
 Some authors don't have an institute specified in the raw metadata we get, so we can add it manually in zotero - see [Fixing-errors](Fixing-errors#zotero-extra).
 
 ## Date
-Dates are hard. Different providers call dates by different names, and have different formats. Then there is the very definition of what a date on a publication should be (see [PubMed-notes#dates]).
+Dates are hard. Different providers call dates by different names, and have different formats. Then there is the very definition of what a date on a publication should be (see [PubMed-notes#dates](PubMed-notes#dates)). This cleaning tries very hard to make sure there is a reasonable date in the clean section.
 
 # Add
 ## Geocode
