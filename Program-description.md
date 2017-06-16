@@ -24,19 +24,21 @@ Dates are hard. Different providers call dates by different names, and have diff
 
 # Add
 ## Geocode
-Automatically convert the institute name into coordinates and get the country and city name.
+Automatically convert the institute name into coordinates and get the country and city name. This is done with a combination of wikidata and google queries.
 
 ## Citations
+Use the DOI and PMID to look up the number of citations on Scopus and PubMed Europe.
 
 # Analyse
-Look at all the metadata and do some basic analytics
+Look at all the [Data-object](Data-object) and do some basic analytics
 - How many times each author has a first author paper.
 - How many times each author appears on any paper.
 - How many times each journal is published in.
 - Frequencies of each MeSH term.
+- etc
 
 # HTML
-Output some html pages showing the list of papers, with links to them, and various metrics.
+Output some html pages showing the list of papers, with links to them, and various metrics. This is the kind of thing you could put on your external facing website, if you wanted.
 
-# BiBTeX?
-Output the metadata in various formats - BiBTex, endnote etc?
+# BiBTeX
+Output the [Data-object](Data-object) in BiBTex format for insertion to your favourite reference manager.
