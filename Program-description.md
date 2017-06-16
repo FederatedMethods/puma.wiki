@@ -12,24 +12,26 @@ Get all the metadata from the various sources and parse into the merged section 
 # Clean
 Parse what is in the merged part of the data object into the clean section.
 
-##Institute
+## Institute
 Names of institutes change all the time (especially over the lifetime of long studies like cohort studies). Then there are the many different spellings and formats of an institution name that people put on papers. Also institutes may be named differently in different languages. In order to merge all of these together a CSV file is used that has all the different spellings mapped to a canonical institute name. It is a manual step to generate this list, and will probably require running the program a few times - adding to the list incrementally.
 
-#Add
-##Geocode
+Some authors don't have an institute specified in the raw metadata we get, so we can add it manually in zotero - see [Fixing-errors](Fixing-errors#zotero-extra).
+
+# Add
+## Geocode
 Automatically convert the institute name into coordinates and get the country and city name.
 
-##Citations
+## Citations
 
-#Analyse
+# Analyse
 Look at all the metadata and do some basic analytics
 - How many times each author has a first author paper.
 - How many times each author appears on any paper.
 - How many times each journal is published in.
 - Frequencies of each MeSH term.
 
-#HTML
+# HTML
 Output some html pages showing the list of papers, with links to them, and various metrics.
 
-#BiBTeX?
+# BiBTeX?
 Output the metadata in various formats - BiBTex, endnote etc?
