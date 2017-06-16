@@ -9,7 +9,6 @@ Install and run
 - [[Zotero setup]]
 - [[Install]]
 - [[Configuration]]
-- [[New Study]]
 - [[Local Extra Data]]
 - [[Fixing errors]]
 
