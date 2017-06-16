@@ -2,7 +2,7 @@ All configuration is done by editing the config file.
 
 # Config File
 
-The config file is called something like config.ini has several variables that need to be changed. This allows the script to run for different studies. The path of the config file to be used can be changed in `/source/config/config.py`.
+By default the pipeline looks for a config file called config.ini, but you can specify any config file with the --config (or -c) flag, it will look in the config folder for a file with that name. This is useful if you want to run multiple instances of the pipeline at the same time on different data sets.
 
 ## Project Details
 
