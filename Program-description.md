@@ -1,12 +1,16 @@
-The pipeline is split up into different functional sections. In each case the emphasis is on dealing with the core metadata object, this is either built, amended, analysed or displayed in each phase.
+The pipeline is split up into different functional sections. In each case the emphasis is on dealing with the core metadata object, this is either built, amended, analysed or displayed in each phase. This page details each of the main sections in the source.
 
+# ./papers.py
+The main bit of code that calls all of the stuff outlined below.
 
+# Config
+Parses the config file to set up global variables like paths and API keys.
 
-#Get
-Get all the metadata from the various sources.
+# Get
+Get all the metadata from the various sources and parse into the merged section of the data object. There is a lot of magic in here.
 
-#Clean
-Clean the metadata up.
+# Clean
+Parse what is in the merged part of the data object into the clean section.
 
 ##Institute
 Names of institutes change all the time (especially over the lifetime of long studies like cohort studies). Then there are the many different spellings and formats of an institution name that people put on papers. Also institutes may be named differently in different languages. In order to merge all of these together a CSV file is used that has all the different spellings mapped to a canonical institute name. It is a manual step to generate this list, and will probably require running the program a few times - adding to the list incrementally.
