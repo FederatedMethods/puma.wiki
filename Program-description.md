@@ -6,6 +6,9 @@ The main bit of code that calls all of the stuff outlined below.
 # Config
 Parses the config file to set up global variables like paths and API keys. There are a lot of options that can be set in the config file - see [Configuration](Configuration).
 
+# Setup
+Tidy the old file tree (if the config file has settings saying so), and build the required bits of a new file tree.
+
 # Get
 Get all the metadata from the various sources and parse into the merged section of the [Data-object](Data-object). There is a lot of magic in here.
 
@@ -40,5 +43,5 @@ Look at all the [Data-object](Data-object) and do some basic analytics
 # HTML
 Output some html pages showing the list of papers, with links to them, and various metrics. This is the kind of thing you could put on your external facing website, if you wanted.
 
-# BiBTeX
+# Bibliography
 Output the [Data-object](Data-object) in BiBTex format for insertion to your favourite reference manager.
