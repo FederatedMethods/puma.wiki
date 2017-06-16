@@ -4,7 +4,7 @@ The pipeline is split up into different functional sections. In each case the em
 The main bit of code that calls all of the stuff outlined below.
 
 # Config
-Parses the config file to set up global variables like paths and API keys.
+Parses the config file to set up global variables like paths and API keys. There are a lot of options that can be set in the config file - see [Configuration](Configuration).
 
 # Get
 Get all the metadata from the various sources and parse into the merged section of the [Data-object](Data-object). There is a lot of magic in here.
