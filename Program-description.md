@@ -1,5 +1,7 @@
 The pipeline is split up into different functional sections. In each case the emphasis is on dealing with the core metadata object, this is either built, amended, analysed or displayed in each phase.
 
+
+
 #Get
 Get all the metadata from the various sources.
 
