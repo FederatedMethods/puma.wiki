@@ -13,7 +13,7 @@ This does need the file tree to be in place to work, so manually make sure the f
 
 The input file goes in /cache/shortname/upload.
 
-Sometimes this fails with errors like "ssl.SSLError: ('The read operation timed out',)", running it again it may get past this - it's not an error specifically with an item. It may make sense to split up the input file into e.g. chunks of 200?
+Sometimes this fails with errors like "ssl.SSLError: ('The read operation timed out',)", running it again it may get past this - it's not an error specifically with an item. It may make sense to split up the input file into e.g. chunks of 200? Although this would take a bit of management - if one fails you would not be able to figure out where it went wrong. Might need to upload a chunk to one library and then move them when it's finished.
 
 
 Can rerun this, it will return a status of unchanged from zotero if it already exists, although it does actually add it to zotero! 
