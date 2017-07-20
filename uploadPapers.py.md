@@ -13,3 +13,4 @@ This does need the file tree to be in place to work, so manually make sure the f
 
 The input file goes in /cache/shortname/upload.
 
+Can rerun this, it will return a status of unchanged from zotero if it already exists.
