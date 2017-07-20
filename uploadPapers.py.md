@@ -2,4 +2,4 @@ We have found it troublesome to upload large numbers of papers to zotero, so we'
 
 Call it like:
 
-python uploadPapers.py --input <input file> --type doi --collection <zotero collection>
+    python uploadPapers.py --input <input file> --type doi --collection <zotero collection>
