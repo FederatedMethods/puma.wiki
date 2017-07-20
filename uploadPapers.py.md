@@ -13,4 +13,7 @@ This does need the file tree to be in place to work, so manually make sure the f
 
 The input file goes in /cache/shortname/upload.
 
-Can rerun this, it will return a status of unchanged from zotero if it already exists, although it does actually add it to zotero!
+Sometimes this fails with errors like "ssl.SSLError: ('The read operation timed out',)", running it again it may get past this - it's not an error specifically with an item. It may make sense to split up the input file into e.g. chunks of 200?
+
+
+Can rerun this, it will return a status of unchanged from zotero if it already exists, although it does actually add it to zotero! 
