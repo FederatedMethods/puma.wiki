@@ -3,3 +3,13 @@ We have found it troublesome to upload large numbers of papers to zotero, so we'
 Call it like:
 
     python uploadPapers.py --input <input file> --type doi --collection <zotero collection>
+
+This does need the file tree to be in place to work, so manually make sure the following exist
+
+    /cache/shortname/processed/upload
+    /cache/shortname/raw/doi
+    /cache/shortname/raw/pubmed/xml
+    /cache/shortname/upload
+
+The input file goes in /cache/shortname/upload.
+
