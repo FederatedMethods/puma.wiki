@@ -14,7 +14,7 @@ This does need the file tree to be in place to work, so manually make sure the f
 The input file goes in /cache/shortname/upload. It has to be a file with a list of dictionary items like
 
     [
-    {"DOI": ""10.1182/blood-2011-03-339630"},
+    {"DOI": "10.1182/blood-2011-03-339630"},
     {"DOI": "10.1182/blood-2012-03-413591"},
     {"DOI": "10.1183/09031936.00068014"}
     ]
