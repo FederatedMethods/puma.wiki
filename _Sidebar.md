@@ -7,7 +7,8 @@ Introduction
 
 Install and run
 - [[Zotero setup]]
-    - [[Bulk upload]] 
+    - [[Bulk upload]]
+    - [[Initial zotero cleaning]]
 - [[Install]]
 - [[Configuration]]
 - [[Local Extra Data]]
