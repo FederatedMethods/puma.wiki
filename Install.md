@@ -14,7 +14,7 @@ Over and above your base python install you will need to have the following
 All of which can be installed with pip, e.g.:
 sudo pip install pyzotero
 
-If you get compilation errors with pip then it might be because you need to install the python-dev package (e.g. sudo apgt-get install python-dev).
+If you get compilation errors with pip then it might be because you need to install the python-dev package (e.g. sudo apt-get install python-dev).
 
 # Grab the source code
 Clone of download from https://github.com/OllyButters/papers
