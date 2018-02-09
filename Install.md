@@ -10,6 +10,7 @@ Over and above your base python install you will need to have the following
 - requests
 - htmlentities  
 - unicodecsv
+- nltk
 
 All of which can be installed with pip, e.g.:
 sudo pip install pyzotero
