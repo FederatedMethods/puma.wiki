@@ -16,6 +16,7 @@ All of which can be installed with pip, e.g.:
 sudo pip install pyzotero
 
 The nltk package might need to be run separately to get the lookup file:
+
     >> python2
     >> import nltk
     >> nltk.download('word..')
