@@ -3,10 +3,12 @@ The file tree looks a little like:
     - cache*
     -- <short_name>
     --- processed
+    ---- cleaned   <- Gold standard clean data
     ---- merged    <- Intermediate files
     --- raw        <- Raw copies of cached data
     ---- doi
     ---- pubmed
+    ---- scopus
     ---- zotero
     --- geodata
     - config
