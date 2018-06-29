@@ -33,3 +33,8 @@ Note that clean_institute is here, but the first author affiliation is not, I fi
 
 # Multiple Papers Found for DOI
 This is a frustrating one - scopus ignores punctuation in queries, so this makes DOIs ambiguous in some cases. This means, for example, that the results for 10.1038/ng.714 and 10.1038/ng714 are returned together. To fix this when multiple results are returned then only papers with exact matching DOIs are counted. If there are multiple matches, in the case where they are multiple records for a paper, then the citation counts are added together if the titles also match.
+
+# Errors in PubMed data
+Sometimes there are errors in the raw data from PubMed. If we can fix these we should:
+
+http://www.ncbi.nlm.nih.gov/books/NBK3827/#pubmedhelp.Typographical_Errors
