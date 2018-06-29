@@ -73,25 +73,13 @@ Pretty much everything is based on the data object we build early on. It is this
                     issue
                 }
             }
-            merged:                   <-- Entire output of collate
+            raw:                      <-- All the raw data, everything in clean has come from here.
             {
-                author
-                abstract
-                zotero_extra:
-                {
-                    whatever_1
-                    whatever_2
-                    etc
-                }
-                <rest of the expected fields>
-                <all of the other fields from the raw data>
-             }
-             raw:                      <-- Place holder showing where could be added in future
-             {
-                 zotero
-                 pubmed
-                 doi
-             }
+                zotero {}
+                pubmed {}
+                doi {}
+                scopus {}
+            }
          },
          {Next paper},
          {Next paper},
