@@ -24,7 +24,7 @@ The nltk package might need to be run separately to get the lookup file:
 If you get compilation errors with pip then it might be because you need to install the python-dev package (e.g. sudo apt-get install python-dev).
 
 # Grab the source code
-Clone of download from https://github.com/OllyButters/papers
+Clone of download from https://github.com/OllyButters/puma
 
 # API keys
 Since we are using several APIs we need to register for a few of them and get some API keys.
