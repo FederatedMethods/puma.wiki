@@ -31,10 +31,10 @@ Since we are using several APIs we need to register for a few of them and get so
 
 - Scopus 
 - Biopython
-- Google Maps [(get key)](https://github.com/OllyButters/papers/wiki/Configuration#google-maps-api-key-setup)
+- Google Maps [(get key)](https://github.com/OllyButters/puma/wiki/Configuration#google-maps-api-key-setup)
 
 # Configuration
-Once you have the keys you need to place them in the configuration file and set the appropriate configuration settings. The guide for this can be found [here](https://github.com/OllyButters/papers/wiki/Configuration).
+Once you have the keys you need to place them in the configuration file and set the appropriate configuration settings. The guide for this can be found [here](https://github.com/OllyButters/puma/wiki/Configuration).
 
 # Run it!
 From the command line execute `./source/papers.py`
