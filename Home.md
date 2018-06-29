@@ -12,7 +12,3 @@ In essence this is a pipeline that takes a list of published academic papers and
 - Analyse it
 - Make some web pages showing it
 - Build a bibliographic reference of all of them for redistribution
-
-
-# Docs to do
-- combined template (with required and optional fields highlighted)
