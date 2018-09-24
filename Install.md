@@ -6,6 +6,7 @@ Over and above your base python install you will need to have the following
 
 - pyzotero
 - biopython
+- pandas
 - jsonpath-rw
 - requests
 - htmlentities  
