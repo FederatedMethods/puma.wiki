@@ -7,7 +7,7 @@ Over and above your base python install you will need to have the following
 - pyzotero
 - biopython
 - pandas
-- jsonpath-rw
+- jsonpath_rw
 - requests
 - htmlentities  
 - unicodecsv
