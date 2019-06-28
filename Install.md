@@ -12,6 +12,7 @@ Over and above your base python install you will need to have the following
 - htmlentities  
 - unicodecsv
 - nltk
+- sparqlwrapper
 
 All of which can be installed with pip, e.g.:
 sudo pip install pyzotero
