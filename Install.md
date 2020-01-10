@@ -17,6 +17,8 @@ Over and above your base python install you will need to have the following
 All of which can be installed with pip, e.g.:
 sudo pip install pyzotero
 
+sudo pip3 install pyzotero
+
 The nltk package might need to be run separately to get the lookup file:
 
     >> python2
