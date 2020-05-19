@@ -13,7 +13,7 @@ Over and above your base python3 install you will need to have the following
 
 which you can install using the requirements.txt file in the source folder with a command like:
 
-pip3 install -r requirements.txt
+    pip3 install -r requirements.txt
 
 # Grab the source code
 Clone of download from https://github.com/OllyButters/puma
@@ -29,4 +29,5 @@ Since we are using several APIs we need to register for a few of them and get so
 Once you have the keys you need to place them in the configuration file and set the appropriate configuration settings. The guide for this can be found [here](https://github.com/OllyButters/puma/wiki/Configuration).
 
 # Run it!
-From the command line execute `./source/papers.py`
+From the command line execute: 
+    ./source/papers.py
