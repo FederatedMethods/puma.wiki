@@ -2,30 +2,18 @@
 Assuming a linux environment, it shouldn't matter too much which, but we've only developed/tested on recent versions of Ubuntu.
 
 # Additional python modules
-Over and above your base python install you will need to have the following 
+Over and above your base python3 install you will need to have the following 
 
 - pyzotero
 - biopython
 - pandas
 - jsonpath_rw
-- requests
-- htmlentities  
-- unicodecsv
 - nltk
 - sparqlwrapper
 
-All of which can be installed with pip, e.g.:
-sudo pip install pyzotero
+which you can install using the requirements.txt file in the source folder with a command like:
 
-sudo pip3 install pyzotero
-
-The nltk package might need to be run separately to get the lookup file:
-
-    >> python2
-    >> import nltk
-    >> nltk.download('wordnet')
-
-If you get compilation errors with pip then it might be because you need to install the python-dev package (e.g. sudo apt-get install python-dev).
+pip3 install -r requirements.txt
 
 # Grab the source code
 Clone of download from https://github.com/OllyButters/puma
