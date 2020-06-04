@@ -10,19 +10,23 @@ The file tree looks a little like:
     ---- pubmed
     ---- scopus
     ---- zotero
-    --- geodata
-    - config
+    --- geodata    <- Derived geocoded organisations
+    - config       <- Config files
     - data*        <- Outputed csv files etc
+    -- <short_name>
     - html*        <- Outputed html files
     -- <short_name>
-    - inputs
-    - log*
+    - logs*
     - source        <- All the source code
     -- add          <- Add extra metadata (geocode, citations etc)
     -- analyse      <- Do some stats
     -- bibliography <- Create bibliographic files
     -- clean        <- Clean up the metadata
+    -- config       <- Parse the config file.
     -- get          <- Get the metadata
-    -- html         <- Make the static html files
+    -- networks     <- Generate author network graph
+    -- plots        <- Generate some plots of the exported data
+    -- setup        <- Build the file tree (deleting caches as appropriate)
+    -- web_pages    <- Make the static html files
 
 Folders with a * next to them get generated when the program runs, and can be safely deleted. Although deleting the cache will make the next run take much longer.
