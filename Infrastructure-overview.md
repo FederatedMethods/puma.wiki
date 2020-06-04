@@ -1,1 +1,1 @@
-[[images/papers_infrastructure.png]]
+[[images/puma-process-flowchart-simpler-3col.png]]

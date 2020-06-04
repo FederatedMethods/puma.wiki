@@ -11,8 +11,11 @@ Install and run
     - [[Initial zotero cleaning]]
 - [[Install]]
 - [[Configuration]]
+- [[Run]]
 - [[Local Extra Data]]
 - [[Fixing errors]]
+- [[Web output]]
+- [[Data output]]
 
 Reference
 - [[File tree]]

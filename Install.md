@@ -28,7 +28,3 @@ Since we are using several APIs we need to register for a few of them and get so
 # Configuration
 Once you have the keys you need to place them in the configuration file and set the appropriate configuration settings. The guide for this can be found [here](https://github.com/OllyButters/puma/wiki/Configuration).
 
-# Run it!
-From the command line execute:
-
-    ./source/papers.py
