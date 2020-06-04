@@ -1,35 +1,22 @@
 We are using several APIs. This page will give an overview of each API used and what for.
 
 # Altmetric
-Other stats to display on the web pages.
+Altmetric ([https://altmetric.com]) displays the number of interactions a publication has had based on data sources suceh as Twitter, blogs, policy writers, patents etc. This should give a more holistic view of the impact of a publication.
 
-# DOI.org
-Lots of extra metadata about the papers.
+# doi.org
+([https://doi.org]) is the canonical source of DOI resolution. It has a limited set of metadata about publications. 
 
 # Elsevier/Scopus
-Citations:
-http://api.elsevier.com/content/search/scopus
-
-# Google Maps
-Used in combination with Wikidata to geocode first author institutes.
-(Look at the [Maintenance Instruction](https://github.com/OllyButters/papers/wiki/Maintenance-Instructions) page for instructions on how to create google API keys)
+Scopus (owned by Elsevier) has a broad metadata collection based on publications. A key part of this is the citation count it offers.
 
 # Google Charts
 Used for drawing charts on the html pages.
 
 # PubMed
-Lots of extra metadata about the papers.
-To pull out any PubMed data the biopython library is needed:
-
-main docs here http://biopython.org/DIST/docs/tutorial/Tutorial.html#sec%3Aefetch
-
-http://www.nlm.nih.gov/bsd/licensee/elements_descriptions.html
-
-maybe useful info on field descriptions http://www.nlm.nih.gov/bsd/mms/medlineelements.html
+PubMed has very detailed metadata, but only on a subset of publications.
 
 # WikiData
-Geocode first author institutes:
-https://query.wikidata.org/
+WikiData is used to geocode first author institutes via its SPARQL query API.
 
 # Zotero
 The source of the list of papers.
