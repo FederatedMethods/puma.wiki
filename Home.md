@@ -1,7 +1,7 @@
 Welcome to the PUMA wiki!
 
 
-PUMA = PUblications Metadata Augmentation
+PUMA = **PU**blications **M**etadata **A**ugmentation
 
 # General Overview
 In essence this is a pipeline that takes a list of published academic papers and uses various APIs to add extra metadata to them. This can include numbers of citations, geolocation of first authors etc. With this extra metadata we should be able to generate rich web pages with lists of publications (grouping things by subject, showing citations etc). We can also generage useful datasets for analysis with other software.
