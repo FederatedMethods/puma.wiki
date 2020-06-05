@@ -8,30 +8,36 @@ By default the pipeline looks for a config file called config.ini, but you can s
 
 The project `name` sets the main title on the html pages. The `short_name` sets the file paths for the cache and html outputs.
 
-The `colour_hex_primary` and `colour_hex_secondary` allows the sites colour scheme to be changed from one place. The primary colour is the main colour used for the sites top bar and other headings. The secondary colour is used on some charts.
+The `colour_hex_primary` and `colour_hex_secondary` allows the sites colour scheme to be changed from one place. The primary colour is the main colour used for the sites top bar and other headings. The secondary colour is used on some charts. These are hex codes (see e.g. https://htmlcolorcodes.com/) and specified without the `#`.
 
 - `header_image_url` is the address of the image in the top header bar.  
 - `header_institution` is the title that is displayed when a user hovers over the image.  
 - `header_institution_url` is the address the user is taken to when they click on the image.
-
-- `side_image_url` is the address of the image on the left below the navigation menu.  
+- `side_image_filename` is the address of the image on the left below the navigation menu.  
 - `side_image_link` is the address the user is take to when they click on the image.
 
-## Scopus
+## Collate
 
-- `scopus_force_citation_update` forces the script to ignore the cache and get new citation data.  
-- `scopus_api_key` is the API key used for getting citation data from Scopus.  
-- `scopus_citation_max_age_days` is the maximum age in days that a citation count can sit in the cache before it is classes as out of date and is overwritten (This value applies to Scopus and EuropePMC citation counts).  
-- `scopus_run_citation` is a flag that decides whether or not to allow the add.citations.citations script to run (The EuropePMC citations are retrieved as part of the add.citations.citations script so that is also affected by this flag).
+- `zotero_get_all` flag to force redownloading of the Zotero metadata. (1=force redownload, 0=only download if not in cache). Note that the pipeline will get a list of publications from Zotero every time (regardless of this flag), this just sets if the metadata record should be downloaded.
+- `use_doi_pubmed_cache` flag to force redownloading of DOI and PubMed data (regardless of presence in cache). (1=use cache, 0=force redownload) 
 
 ## Zotero API
+
 - `zotero_api_key` - Get this from the zotero webpages (see [zotero set up]).
 - `zotero_collection` - Which set of publications you are interested in, get from the URL, might look like VRFSSMRQ.
 - `zotero_type` - Probably 'group'
 - `zotero_id` - The ID of the type above. In the URL, e.g. 811126
 
 ## Pubmed API
+
 - `pubmed_email` - Pubmed like to know who is using their API and warn you if you hit usage limits, so put your email here.
+
+## Scopus
+
+- `scopus_force_citation_update` forces the script to ignore the cache and get new citation data.  
+- `scopus_api_key` is the API key used for getting citation data from Scopus.  
+- `scopus_citation_max_age_days` is the maximum age in days that a citation count can sit in the cache before it is classed as out of date and is overwritten (This value applies to Scopus and EuropePMC citation counts).  
+- `scopus_run_citation` is a flag that decides whether or not to allow the add.citations.citations script to run (The EuropePMC citations are retrieved as part of the add.citations.citations script so that is also affected by this flag).
 
 ## Google APIs
 
@@ -47,7 +53,7 @@ If this system is later changed to run on a single server then a server API key 
 
 ## Logging
 
-- `loglevel` set the log level.
+`loglevel` set the log level. Can be one of DEBUG, INFO, WARNING, ERROR, CRITICAL.
 
 ## Metrics
 
@@ -55,4 +61,11 @@ Some calculations on the metrics page require the `metrics_study_start_year` and
 
 ## Pages
 
-You may choose to hide or display certain pages. The options in this section let you hide specific ones. It does not prevent the page from being generated. It just doesn't show the page on the navigation menu.
+There are a small number of pages that may not be relevant to you, these can be turned off.
+
+- `page_show_author_network` - Remove Network link from navigation. (True/False)
+- `public_facing` - There are some pages that are useful for data cleaning and debugging but are not intended for public facing webpages. Setting this to True will not show links to them in the navigation menu. (True/False)
+
+## Networks
+
+`create_networks` - the generation of linked networks of authors is computationally intensive, so if you don't want to use it then don't generate it. (True/False)

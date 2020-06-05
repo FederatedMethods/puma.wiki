@@ -12,7 +12,6 @@ The keyword metadata is used to build a list of all available keywords.
 
 [[images/puma_alspac_html_keywords.png]]
 
-
 # Specific keyword info
 
 Clicking on a keyword takes you to a summary page showing all the publications which have that keyword. This page also shows the number of citations each of these papers have, this helps to highlight popular papers about this subject.

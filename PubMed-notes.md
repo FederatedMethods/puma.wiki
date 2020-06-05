@@ -1,4 +1,5 @@
 # Dates
+
 How do you define when a paper was published? Is it the day it is accepted for publication, the day an e-print is published online, or the day the physical paper copy is released? PubMed have thought about this and defined some rules -
 http://www.nlm.nih.gov/bsd/licensee/elements_article_source.html
 Essentially they are saying it is up to the publisher to decide when the date should be. An example is e.g.

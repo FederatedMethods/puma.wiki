@@ -4,7 +4,11 @@ These may require some small additions in order to get the script to work proper
 
 # Institution Cleaning
 
-Affiliation names need to be "cleaned" so that wikidata queries can be performed. The cleaning code is in `/source/clean/clean.py`. Clean institution names need to be added manually. The cleaning file is `/config/institute_cleaning.csv`. There is a section for email addresses and for institution names. The clean names are in the right hand column.
+Affiliation names need to be "cleaned" so that wikidata queries can be performed. The cleaning is done via a manually built lookup up which has variations of institution names mapped to the canonical name. The canonical name used here is the name used in wikidata. Email addresses are also used to map to the canonical name. This process means that e.g. 
+
+_University of Bristol, Bristol University, Some department at Bristol University, someone@bristol.ac.uk, someoneelse@bris.ac.uk_ all get mapped to _University of Bristol_.
+
+The cleaning code is in `/source/clean/clean.py`. Clean institution names need to be added manually. The cleaning file is `/config/institute_cleaning.csv`. There is a section for email addresses and for institution names. The clean names are in the right hand column.
 
 # Institute Coordinates Backup
 

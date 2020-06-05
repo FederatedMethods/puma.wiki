@@ -19,17 +19,16 @@ which you can install using the requirements.txt file in the source folder with 
 
 # Grab the source code
 
-Clone of download from https://github.com/OllyButters/puma
+Clone or download from https://github.com/OllyButters/puma
 
 # API keys
 
 Since we are using several APIs we need to register for a few of them and get some API keys.
 
-- Scopus 
+- Scopus
 - Biopython
 - Google Maps [(get key)](https://github.com/OllyButters/puma/wiki/Configuration#google-maps-api-key-setup)
 
 # Configuration
 
 Once you have the keys you need to place them in the configuration file and set the appropriate configuration settings. The guide for this can be found [here](https://github.com/OllyButters/puma/wiki/Configuration).
-
