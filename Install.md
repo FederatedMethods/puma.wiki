@@ -2,6 +2,10 @@
 
 Assuming a linux environment, it shouldn't matter too much which, but we've only developed/tested on recent versions of Ubuntu.
 
+# Grab the source code
+
+Clone or download from https://github.com/OllyButters/puma
+
 # Additional python modules
 
 Over and above your base python3 install you will need to have the following 
@@ -16,10 +20,6 @@ Over and above your base python3 install you will need to have the following
 which you can install using the requirements.txt file in the source folder with a command like:
 
     pip3 install -r requirements.txt
-
-# Grab the source code
-
-Clone or download from https://github.com/OllyButters/puma
 
 # API keys
 
