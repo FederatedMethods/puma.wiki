@@ -39,18 +39,6 @@ The `colour_hex_primary` and `colour_hex_secondary` allows the sites colour sche
 - `scopus_citation_max_age_days` is the maximum age in days that a citation count can sit in the cache before it is classed as out of date and is overwritten (This value applies to Scopus and EuropePMC citation counts).  
 - `scopus_run_citation` is a flag that decides whether or not to allow the add.citations.citations script to run (The EuropePMC citations are retrieved as part of the add.citations.citations script so that is also affected by this flag).
 
-## Google APIs
-
-It might make sense to use different API keys for different studies depending on the request quotas for the different APIs. For some APIs, e.g. google maps, the quota is for your google account not individual API keys so having separate API keys on the same account will not help.
-
-### Google Maps API Key Setup
-
-To setup and edit Google API keys you must use the google developers console [https://console.developers.google.com](https://console.developers.google.com).  
-
-After creating an account click the "project" dropdown in the top left and create a new project. After creating a project select `library` from the menu on the left. In the Google Maps APIs section select `Google Maps Geocoding API` and then click on `enable` at the top. The select `Credentials` from the menu on the left and click on `Create credentials` and then `API Key`. Create a new browser key and follow through the options. The API Key will not actually be used on a browser but that options allows you to create a key without specifying an IP address or website address which makes running the script from different IP addresses a problem. 
-
-If this system is later changed to run on a single server then a server API key can be created with the appropriate IP address set and it can just replace the old browser key in the config file.
-
 ## Logging
 
 `loglevel` set the log level. Can be one of DEBUG, INFO, WARNING, ERROR, CRITICAL.
