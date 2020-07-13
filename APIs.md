@@ -10,7 +10,7 @@ Altmetric [https://altmetric.com](https://altmetric.com) displays the number of 
 
 # Elsevier/Scopus
 
-Scopus (owned by Elsevier) has a broad metadata collection based on publications. A key part of this is the citation count it offers.
+Scopus (owned by Elsevier) has a broad metadata collection based on publications. A key part of this is the citation count it offers. https://dev.elsevier.com/api_key_settings.html 20000 API call limit. Look at the headers of a call to https://api.elsevier.com/content/search/scopus?apiKey=<your api key> to see how many you have left. Can use something like postman to 
 
 # Google Charts
 
