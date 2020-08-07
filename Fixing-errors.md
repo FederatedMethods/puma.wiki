@@ -1,4 +1,14 @@
-Given that we are harvesting data from lots of sources there are bound to be missing bits of data that need to be dealt with. Common missing data errors are:
+Given that we are harvesting data from lots of sources there are bound to be missing bits of data that need to be dealt with. We've built a web page that helps to find and fix them. In the HTML folder will be a file called coverage_report.html which is a large table like:
+
+[[images/puma_alspac_coverage_report.png]]
+
+It highlights where there is missing data. Where there is a missing item that may really be missing (e.g. because there is no metadata available from doi.org) it is orange. If it really should be present (e.g. because it has an address but it has failed to geocode it due to a gap in the config files) then it is highlighted red. 
+
+Since it is very helpful to have both a DOI and PMID there is a clickable link to search PubMed based on a DOI etc. Where new info like is found it can be added to Zotero.
+
+There are cases where external data really is missing, but where it can be fixed:
+
+Common missing data errors are:
 
 - Institute X not on wikidata
 - Date missing
