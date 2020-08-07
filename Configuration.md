@@ -10,9 +10,11 @@ The project `name` sets the main title on the html pages. The `short_name` sets 
 
 The `colour_hex_primary` and `colour_hex_secondary` allows the sites colour scheme to be changed from one place. The primary colour is the main colour used for the sites top bar and other headings. The secondary colour is used on some charts. These are hex codes (see e.g. https://htmlcolorcodes.com/) and specified without the `#`.
 
-- `header_image_url` is the address of the image in the top header bar.  
-- `header_institution` is the title that is displayed when a user hovers over the image.  
+- `header_institution_logo_filename` is the address of the image in the top header bar.  
+- `header_institution_name` is the title that is displayed when a user hovers over the image.  
 - `header_institution_url` is the address the user is taken to when they click on the image.
+
+The side image details can be left blank.
 - `side_image_filename` is the address of the image on the left below the navigation menu.  
 - `side_image_link` is the address the user is take to when they click on the image.
 
@@ -24,7 +26,7 @@ The `colour_hex_primary` and `colour_hex_secondary` allows the sites colour sche
 ## Zotero API
 
 - `zotero_api_key` - Get this from the zotero webpages (see [zotero set up]).
-- `zotero_collection` - Which set of publications you are interested in, get from the URL, might look like VRFSSMRQ.
+- `zotero_collection` - Which set of publications you are interested in, get from the URL when you click on a collection in the web interface, might look like VRFSSMRQ.
 - `zotero_type` - Probably 'group'
 - `zotero_id` - The ID of the type above. In the URL, e.g. 811126
 
@@ -36,7 +38,7 @@ The `colour_hex_primary` and `colour_hex_secondary` allows the sites colour sche
 
 - `scopus_force_citation_update` forces the script to ignore the cache and get new citation data.  
 - `scopus_api_key` is the API key used for getting citation data from Scopus.  
-- `scopus_citation_max_age_days` is the maximum age in days that a citation count can sit in the cache before it is classed as out of date and is overwritten (This value applies to Scopus and EuropePMC citation counts).  
+- `scopus_citation_max_age_days` is the maximum age in days that a citation count can sit in the cache before it is classed as out of date and is overwritten.  
 - `scopus_run_citation` is a flag that decides whether or not to allow the add.citations.citations script to run (The EuropePMC citations are retrieved as part of the add.citations.citations script so that is also affected by this flag).
 
 ## Logging
