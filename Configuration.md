@@ -2,7 +2,7 @@ All configuration is done by editing the config file.
 
 # Config File
 
-By default the pipeline looks for a config file called config.ini, but you can specify any config file with the --config (or -c) flag, it will look in the config folder for a file with that name. This is useful if you want to run multiple instances of the pipeline at the same time on different data sets.
+By default the pipeline looks for a config file called config.ini, but you can specify any config file with the --config (or -c) flag (e.g. ./papers.py --config my-config-file.ini), it will look in the config folder for a file with that name. This is useful if you want to run multiple instances of the pipeline at the same time on different data sets.
 
 ## Project Details
 
@@ -56,4 +56,4 @@ There are a small number of pages that may not be relevant to you, these can be 
 
 ## Networks
 
-`create_networks` - the generation of linked networks of authors is computationally intensive, so if you don't want to use it then don't generate it. (True/False)
+`create_networks` - we are starting to do network stuff, but it is very experimental at this stage. The generation of linked networks of authors is computationally intensive, so if you don't want to use it then don't generate it. (True/False)
