@@ -1,4 +1,6 @@
-We have found it can be troublesome to upload large numbers of papers to zotero, so we've got a simple upload script that helps.
+If you have a well formatted bibliography file (e.g. a BibTeX file) then use the import feature in the Zotero client. If you have a smallish number of DOIs/PMIDs then use the Zotero client also. 
+
+We have found it can be troublesome to upload large numbers (like a thousand) of papers to zotero, so we've got a simple upload script that helps.
 
 Call it like:
 
