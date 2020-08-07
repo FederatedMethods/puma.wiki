@@ -30,6 +30,8 @@ Some data can be missing from the data sources (for example, dates). This is sol
 
 Note that clean_institute is here, but the first author affiliation is not, I figure this makes sense. Note the format of clean_first_author. Also note that these are a last resort when trying to figure out the values - THEY DO NOT OVERRIDE VALUES FROM ELSEWHERE.
 
+If you update values in Zotero then you need to delete the corresponding Zotero file in the cache/<shortname>/raw/zotero directory (sometimes it is easier to just delete them all).
+
 # Multiple Papers Found for DOI
 
 This is a frustrating one - scopus ignores punctuation in queries, so this makes DOIs ambiguous in some cases. This means, for example, that the results for 10.1038/ng.714 and 10.1038/ng714 are returned together. To fix this when multiple results are returned then only papers with exact matching DOIs are counted. If there are multiple matches, in the case where they are multiple records for a paper, then the citation counts are added together if the titles also match.
