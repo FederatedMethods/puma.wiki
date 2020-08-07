@@ -10,14 +10,13 @@ Call it whatever you want, add some blurb/images if you want. Note this should b
 
 ## Create some collections
 
-Make a hierarchy of collections in the group library. We have gone with:
+Make a collection in the group library, you can call it anything you like. You can have multiple collections e.g.:
+
 - Abandoned
 - Published
-    - Refereed
-    - Not refereed
 - Submitted
 
-The logic here is that the pipeline can then deal with the refereed and not refereed publications separately. The Abandoned and Submitted folders can just be ignored by the pipeline and serve as a reference for whoever manages the publications lists.
+The pipeline will only work on one collection at once however.
 
 ## Create an API key
 
