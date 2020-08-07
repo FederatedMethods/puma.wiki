@@ -30,10 +30,10 @@ Create a key that has read only access to the group library. Make sure not to gi
 
 Zotero is a mature piece of software with good use documentation (see https://www.zotero.org/support/) so we don't go into much detail on how to use it here.
 
-We do recommend installing the Zotero software (as opposed to just using the web interface). Once installed you can connect to your Zotero account and all your lists of publications will sync across.
+We do recommend installing the Zotero software (as opposed to just using the web interface as at the time of writing you cannot bulk upload publications to the web interface). Once installed you can connect to your Zotero account and all your lists of publications will sync across.
 
 ## Putting information into zotero
 
 There are a variety of ways of importing metadata into Zotero, it can be done individually by adding e.g. a DOI or PMID which then triggers Zotero to look up a subset of relevant metadata from CrossRef.org. We strongly suggest adding publications by PMID if relevant - this will lead to better metadata when the pipeline is run.
 
-Bulk metadata can be imported into Zotero. An excellent (!) source of an example metadata set (in BibTeX format) is at https://zenodo.org/record/2276785#.XtoalhbTVo9
+Bulk metadata can be imported into Zotero. An excellent (!) source of an example metadata set (in BibTeX format) is at https://zenodo.org/record/2276785
