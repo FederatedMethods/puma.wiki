@@ -25,9 +25,8 @@ which you can install using the requirements.txt file in the source folder with 
 
 Since we are using several APIs we need to register for a few of them and get some API keys.
 
+- Zotero
 - Scopus
-- Biopython
-- Google Maps [(get key)](https://github.com/OllyButters/puma/wiki/Configuration#google-maps-api-key-setup)
 
 # Configuration
 
