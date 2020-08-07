@@ -1,4 +1,4 @@
-Since the data in zotero is the source data the pipeline uses it needs to be as clean as possible. Below are some sources of uncleanness we have come across. Using either the stand alone program or the firefox plug in is the only real way to deal with these - the web site doesn't offer as good UI.
+Since the data in zotero is the source data the pipeline uses it needs to be as clean as possible. Below are some sources of uncleanness we have come across.
 
 # Duplicates
 
