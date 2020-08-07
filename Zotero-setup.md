@@ -10,7 +10,7 @@ Call it whatever you want, add some blurb/images if you want. Note this should b
 
 ## Create some collections
 
-Make a collection in the group library, you can call it anything you like. You can have multiple collections e.g.:
+Make a "collection" in the group library, you can call it anything you like. You can have multiple collections e.g.:
 
 - Abandoned
 - Published
