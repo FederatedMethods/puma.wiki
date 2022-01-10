@@ -27,3 +27,4 @@ Misc
 - [[Other data providers]]
 - [[Author Network Diagram]]
 - [[Institution Location]]
+- [[Azure auto running]]
