@@ -19,3 +19,6 @@ Using the bibliographic manager Zotero we can make sure we get a structured clea
 - Add some extra metadata to it (citations, geocode etc)
 - Analyse it
 - Make some web pages showing it
+
+## Repo config
+### puma_cache
