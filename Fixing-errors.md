@@ -1,4 +1,4 @@
-Given that we are harvesting data from lots of sources there are bound to be missing bits of data that need to be dealt with. We've built a web page that helps to find and fix them. In the HTML folder will be a file called coverage_report.html which is a large table like:
+Given that we are harvesting data from lots of sources there are bound to be missing bits of data that need to be dealt with. We've built a web page that helps to find and fix them. In the cache folder will be a file called coverage_report.html which is a large table like:
 
 [[images/puma_alspac_coverage_report.png]]
 
