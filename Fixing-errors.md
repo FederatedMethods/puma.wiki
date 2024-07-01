@@ -37,6 +37,7 @@ Some data can be missing from the data sources (for example, dates). This is sol
     date:01/01/1970
     clean_institute:University of Bristol
     clean_first_author: Smith J
+    keywords: science|hats|cats
 
 Note that clean_institute is here, but the first author affiliation is not, I figure this makes sense. Note the format of clean_first_author. Also note that these are a last resort when trying to figure out the values - THEY DO NOT OVERRIDE VALUES FROM ELSEWHERE.
 
