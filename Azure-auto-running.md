@@ -2,7 +2,7 @@ Azure devops pipelines lets us run PUMA automatically!
 
 Directories which are kept together when running PUMA locally are split out into different repositories in this implementation due to a variety of reasons:
 
-- The actual PUMA code (https://github.com/OllyButters/puma)
+- The actual PUMA code (https://github.com/FederatedMethods/puma)
 - The cache is in a private repo (these are not allowed to be public due to licencing rules).
 - The configs are in a private repo (these have API keys in them).
 - The html output set up to be served as gh-pages (this is in a separate repo as it was making the source repo too large).
